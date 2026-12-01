@@ -39,7 +39,7 @@
     <label for="nav_toggle" class="nav_toggle" aria-label="Toggle navigation"></label>
     <ul class="nav_list" onclick="document.getElementById('nav_toggle').checked = false">
       <li class="nav_item" href="#research"><a class="nav_item_1" href="#research">Research</a></li>
-      <li class="nav_item nav_placeholder" style="visibility:hidden;"><a class="nav_item_1" href="#cv">CV</a></li>
+      <li class="nav_item"><a class="nav_item_1" href="./public/cv.pdf" target="_blank">CV</a></li>
       <li class="nav_item "><a class="nav_item_2" href="#top">Marcel Wack</a></li>
       <li class="nav_item"><a class="nav_item_1" href="#coding">Coding</a></li>
       <li class="nav_item"><a class="nav_item_1" href="#teaching">Teaching</a></li>
@@ -93,68 +93,33 @@ My main contributions so far lie at the intersection of quantum information theo
 </section>
 <section id="research" class="research">
   <h1>Research</h1>
+  <p>
   My research focuses primarily on computational methods in combinatorics and algebra, particularly in the context of quantum information theory.
+  </p>
   <h2>Publications</h2>
-  <ul class="publication_list">
-    <li class="publication_item">
-      <details class="abstract">
-        <summary>
-          <span class="publication_author">D. Corey, M. Joswig, J. Schanz, <u>M. Wack</u>, M. Weber,</span>
-          <strong>Quantum automorphisms of matroids</strong>, <em>Journal of Algebra vol. 667, 2025.</em>
-          <a href="https://doi.org/10.1016/j.jalgebra.2024.11.036" target="_blank">Link</a>
-        </summary>
+  <div class="tag_filter" data-items="#research .publication_item"></div>
+  <div class="pub_year pub_panel">
+    <h3>2026</h3>
+    <ul class="publication_list">
+      <li class="publication_item" data-tags="Patchworking">
+        <details class="abstract">
+          <summary>
+            <span class="pub_head"><span class="pub_type preprint">Preprint</span> <strong>Complete enumeration of maximal T-curves in degrees eight and nine</strong> <span class="pub_links"><a href="https://arxiv.org/abs/2611.16659" target="_blank">arXiv</a></span></span>
+            <span class="pub_meta"><span class="publication_author">Z. Geiselmann, M. Joswig, L. Kastner, <u>M. Wack</u></span> <span class="pub_dot">·</span> <em>arXiv:2611.16659</em></span>
+          </summary>
         <p>
-        Motivated by the vast literature of quantum automorphism groups of graphs, we define and study quantum automorphism groups of matroids. A key feature of quantum groups is that there are many quantizations of a classical group, and this phenomenon manifests in the cryptomorphic characterizations of matroids. Our primary goals are to understand, using theoretical and computational techniques, the relationship between these quantum groups and to find when these quantum groups exhibit quantum symmetry. Finally, we prove a matroidal analog of Lovász's theorem characterizing graph isomorphisms in terms of homomorphism counts.
+        We use a highly parallelized backtracking algorithm implemented in CUDA to enumerate every compatible collection of Harnack splits in degrees eight and nine.
+        By a theorem of Haas (1997) this yields every maximal T-curve.
+        In this way, we find that exactly 38 real schemes of real plane algebraic curves of degree eight with 22 real components and 225 of degree nine with 29 real components are realized by combinatorial patchworking.
         </p>
-      </details>
-    </li>
-    <li class="publication_item">
-      <details class="abstract">
-        <summary>
-          <span class="publication_author">L. Schmitz, <u>M. Wack</u>,</span>
-          <strong>Finite Gröbner bases for quantum symmetric groups</strong>, <em>Journal of Symbolic Computation vol. 136, 2026.</em>
-          <a href="https://doi.org/10.1016/j.jsc.2026.102565" target="_blank">Link</a>
-        </summary>
-        <p>
-        Non-commutative Gröbner bases of two-sided ideals are not necessarily finite. Motivated by this, we provide a closed-form description of a finite and reduced Gröbner bases for the two-sided ideal used in the construction of Wangs quantum symmetric group. In particular, this proves that the word problem for quantum symmetric groups is decidable.
-        </p>
-      </details>
-    </li>
-    <li class="publication_item">
-      <details class="abstract">
-        <summary>
-          <span class="publication_author">D. Corey, S. Schmidt, <u>M. Wack</u>,</span>
-          <strong>Matroid isomorphism games</strong>, <em>(preprint), 2025.</em>
-          <a href="https://doi.org/10.48550/arXiv.2507.06225" target="_blank">Link</a>
-        </summary>
-        <p>
-          We define and study a collection of matroid isomorphism games corresponding to various axiomatic characterizations of matroids. These are nonlocal games played between two cooperative players. Each game is played on two matroids, and the matroids are isomorphic if and only if the game has a perfect classical winning strategy. We define notions of quantum isomorphism in terms of perfect quantum commuting strategies, and we find a pair of nonisomorphic matroids that are quantum isomorphic. We also give a purely algebraic characterization of quantum isomorphic matroids. Finally, we use this notion of quantum isomorphism to describe a new type of quantum automorphism group of a matroid and derive a sufficient condition for a matroid to have nonclassical quantum automorphism.
-        </p>
-      </details>
-    </li>
-    <li class="publication_item">
-      <details class="abstract">
-        <summary>
-          <span class="publication_author">Z. Geiselmann, M. Joswig, L. Kastner, K. Mundinger, S. Pokutta, C. Spiegel, <u>M. Wack</u>, M. Zimmer,</span>
-          <strong>121 Patchworked Curves of Degree Seven</strong>, <em>(preprint), 2026.</em>
-          <a href="https://doi.org/10.48550/arXiv.2602.06888" target="_blank">Link</a>
-        </summary>
-        <p>
-  The 121 real schemes, i.e., ambient isotopy classes, of smooth real plane algebraic curves of degree seven were classified by Viro (1984).
-  By constructing one patchwork of the dilated triangle for each real scheme, we provide an explicit method for constructing polynomials realizing each real scheme.
-  In particular, every real scheme of degree seven can be realized as a T-curve.
-  We also show that the same does not hold for degree eight: there are known maximal real schemes (M-curves) that cannot be realized as a T-curve.
-  This resolves a question of Itenberg and Viro (1996).
-        </p>
-      </details>
-    </li>
-    <li class="publication_item">
-      <details class="abstract">
-        <summary>
-          <span class="publication_author">Z. Geiselmann, M. Joswig, L. Kastner, K. Mundinger, S. Pokutta, C. Spiegel, <u>M. Wack</u>, M. Zimmer,</span>
-          <strong>Fast Isotopy Computation for T-Curves</strong>, <em>Mathematical Software – ICMS 2026, Lecture Notes in Computer Science, Springer, 2026.</em>
-          <a href="https://icms-conference.org/2026/papers/paper32/main.pdf" target="_blank">Link</a>
-        </summary>
+        </details>
+      </li>
+      <li class="publication_item" data-tags="Patchworking">
+        <details class="abstract">
+          <summary>
+            <span class="pub_head"><span class="pub_type proceedings">Proceedings</span> <strong>Fast Isotopy Computation for T-Curves</strong> <span class="pub_links"><a href="https://icms-conference.org/2026/papers/paper32/main.pdf" target="_blank">Paper</a></span></span>
+            <span class="pub_meta"><span class="publication_author">Z. Geiselmann, M. Joswig, L. Kastner, K. Mundinger, S. Pokutta, C. Spiegel, <u>M. Wack</u>, M. Zimmer</span> <span class="pub_dot">·</span> <em>ICMS 2026, LNCS, Springer</em></span>
+          </summary>
         <p>
 A T-curve of degree d is given by a regular unimodular triangulation of the dilated two simplex
 together with a sign distribution on its lattice points. By Viro's Patchworking
@@ -166,28 +131,128 @@ allows one to compute billions of real schemes per second, enabling exhaustive
 enumeration at scale. This algorithm was essential for our recent construction
 of all 121 real schemes of degree seven by T-curves.
         </p>
-      </details>
-    </li>
-  </ul>
+        </details>
+      </li>
+      <li class="publication_item" data-tags="Patchworking">
+        <details class="abstract">
+          <summary>
+            <span class="pub_head"><span class="pub_type preprint">Preprint</span> <strong>121 Patchworked Curves of Degree Seven</strong> <span class="pub_links"><a href="https://arxiv.org/abs/2602.06888" target="_blank">arXiv</a></span></span>
+            <span class="pub_meta"><span class="publication_author">Z. Geiselmann, M. Joswig, L. Kastner, K. Mundinger, S. Pokutta, C. Spiegel, <u>M. Wack</u>, M. Zimmer</span> <span class="pub_dot">·</span> <em>arXiv:2602.06888</em></span>
+          </summary>
+        <p>
+  The 121 real schemes, i.e., ambient isotopy classes, of smooth real plane algebraic curves of degree seven were classified by Viro (1984).
+  By constructing one patchwork of the dilated triangle for each real scheme, we provide an explicit method for constructing polynomials realizing each real scheme.
+  In particular, every real scheme of degree seven can be realized as a T-curve.
+  We also show that the same does not hold for degree eight: there are known maximal real schemes (M-curves) that cannot be realized as a T-curve.
+  This resolves a question of Itenberg and Viro (1996).
+        </p>
+        </details>
+      </li>
+      <li class="publication_item" data-tags="Quantum groups">
+        <details class="abstract">
+          <summary>
+            <span class="pub_head"><span class="pub_type journal">Journal</span> <strong>Finite Gröbner bases for quantum symmetric groups</strong> <span class="pub_links"><a href="https://doi.org/10.1016/j.jsc.2026.102565" target="_blank">DOI</a></span></span>
+            <span class="pub_meta"><span class="publication_author">L. Schmitz, <u>M. Wack</u></span> <span class="pub_dot">·</span> <em>J. Symbolic Comput. 136 (2026), 102565</em></span>
+          </summary>
+        <p>
+        Non-commutative Gröbner bases of two-sided ideals are not necessarily finite. Motivated by this, we provide a closed-form description of a finite and reduced Gröbner bases for the two-sided ideal used in the construction of Wangs quantum symmetric group. In particular, this proves that the word problem for quantum symmetric groups is decidable.
+        </p>
+        </details>
+      </li>
+    </ul>
+  </div>
+  <div class="pub_year pub_panel">
+    <h3>2025</h3>
+    <ul class="publication_list">
+      <li class="publication_item" data-tags="Quantum groups">
+        <details class="abstract">
+          <summary>
+            <span class="pub_head"><span class="pub_type preprint">Preprint</span> <strong>Matroid isomorphism games</strong> <span class="pub_links"><a href="https://arxiv.org/abs/2507.06225" target="_blank">arXiv</a></span></span>
+            <span class="pub_meta"><span class="publication_author">D. Corey, S. Schmidt, <u>M. Wack</u></span> <span class="pub_dot">·</span> <em>arXiv:2507.06225</em></span>
+          </summary>
+        <p>
+          We define and study a collection of matroid isomorphism games corresponding to various axiomatic characterizations of matroids. These are nonlocal games played between two cooperative players. Each game is played on two matroids, and the matroids are isomorphic if and only if the game has a perfect classical winning strategy. We define notions of quantum isomorphism in terms of perfect quantum commuting strategies, and we find a pair of nonisomorphic matroids that are quantum isomorphic. We also give a purely algebraic characterization of quantum isomorphic matroids. Finally, we use this notion of quantum isomorphism to describe a new type of quantum automorphism group of a matroid and derive a sufficient condition for a matroid to have nonclassical quantum automorphism.
+        </p>
+        </details>
+      </li>
+      <li class="publication_item" data-tags="Quantum groups">
+        <details class="abstract">
+          <summary>
+            <span class="pub_head"><span class="pub_type journal">Journal</span> <strong>Quantum automorphisms of matroids</strong> <span class="pub_links"><a href="https://doi.org/10.1016/j.jalgebra.2024.11.036" target="_blank">DOI</a></span></span>
+            <span class="pub_meta"><span class="publication_author">D. Corey, M. Joswig, J. Schanz, <u>M. Wack</u>, M. Weber</span> <span class="pub_dot">·</span> <em>J. Algebra 667 (2025), pp. 480–507</em></span>
+          </summary>
+        <p>
+        Motivated by the vast literature of quantum automorphism groups of graphs, we define and study quantum automorphism groups of matroids. A key feature of quantum groups is that there are many quantizations of a classical group, and this phenomenon manifests in the cryptomorphic characterizations of matroids. Our primary goals are to understand, using theoretical and computational techniques, the relationship between these quantum groups and to find when these quantum groups exhibit quantum symmetry. Finally, we prove a matroidal analog of Lovász's theorem characterizing graph isomorphisms in terms of homomorphism counts.
+        </p>
+        </details>
+      </li>
+    </ul>
+  </div>
 </section>
 <section id="coding" class="coding">
   <h1>Coding</h1>
   <p>
-  Since 2022 I am part of the development team of Polymake, a software for research in polyhedral geometry, combinatorics, and related areas.
-  As a member of the team, I am involved in the ongoing process of refactoring the code base from C++11 to C++17.
-  <br />
-  Some of my standalone project are listed below.
+  I write research software in C++, CUDA and Julia, from GPU enumeration of real algebraic curves to packages for the OSCAR computer algebra system.
   </p>
   <h2>Projects</h2>
-  <ul class="publication_list">
+  <div class="tag_filter" data-items=".project_list > li"></div>
+  <ul class="publication_list project_list pub_panel">
     <li class="publication_item">
       <details class="abstract">
         <summary>
-          <a href="https://page.math.tu-berlin.de/~wack/patchworking/patchworking.html" target="_blank" data-lang="C++">Patchworking-GUI</a>
-          <strong>Description:</strong>
-          <span>A graphical user interface for the construction of combinatorial patchworks.</span>
-          <strong>Language:</strong>
-          <em>C++</em>
+          <span class="pub_head"><span class="pub_type cpp">C++</span><span class="pub_type cuda">CUDA</span> <strong>libisotopy</strong> <span class="pub_links"><a href="https://github.com/polymake/libisotopy" target="_blank">Code</a><a href="https://icms-conference.org/2026/papers/paper32/main.pdf" target="_blank">Paper</a></span></span>
+          <span class="pub_meta">Real schemes of T-curves in near-quadratic time, with a CUDA backend that classifies billions of patchworks per second.</span>
+        </summary>
+        <p>
+        A C++ shared library that computes the real scheme, the ambient isotopy type in the real projective plane, of a T-curve given by Viro's combinatorial patchworking.
+        It runs in near-quadratic time in the degree via union-find on the reflected signed triangulation, region adjacency traversal and rooted-tree canonicalization, and its GPU backend makes exhaustive enumeration feasible at scale.
+        It is described in <a href="https://icms-conference.org/2026/papers/paper32/main.pdf" target="_blank">Fast Isotopy Computation for T-Curves</a> and verified the realizability of all 121 real schemes of degree seven.
+        </p>
+      </details>
+    </li>
+    <li class="publication_item">
+      <details class="abstract">
+        <summary>
+          <span class="pub_head"><span class="pub_type cpp">C++</span><span class="pub_type cuda">CUDA</span> <strong>splitenum</strong> <span class="pub_links"><a href="https://github.com/dmg-lab/splitenum" target="_blank">Code</a><a href="https://arxiv.org/abs/2611.16659" target="_blank">Paper</a></span></span>
+          <span class="pub_meta">Exhaustive enumeration of maximal T-curves through compatible Harnack splits, built on libisotopy.</span>
+        </summary>
+        <p>
+        splitenum enumerates every compatible collection of Harnack splits of the degree-d simplex and records the real scheme of the T-curve each collection produces.
+        By Haas' theorem a T-curve is maximal exactly when its signs arise from Harnack's by such a collection, so every node of the search is an M-curve and the output is the exact distribution of nodes over the realized M-schemes.
+        All isotopy computations are done by libisotopy.
+        It is the code behind <a href="https://arxiv.org/abs/2611.16659" target="_blank">Complete enumeration of maximal T-curves in degrees eight and nine</a>.
+        </p>
+      </details>
+    </li>
+    <li class="publication_item">
+      <details class="abstract">
+        <summary>
+          <span class="pub_head"><span class="pub_type cpp">C++</span><span class="pub_type algebra">Comp. algebra</span><span class="pub_type perl">Perl</span> <strong>polymake</strong> <span class="pub_links"><a href="https://polymake.org" target="_blank">Web</a></span></span>
+          <span class="pub_meta">Developer since 2022, moving the code base from C++11 to C++17.</span>
+        </summary>
+        <p>
+        polymake is open source software for research in polyhedral geometry, combinatorics, and related areas.
+        Since 2022 I am part of its development team, and I am involved in the ongoing process of refactoring the code base from C++11 to C++17.
+        </p>
+      </details>
+    </li>
+    <li class="publication_item">
+      <details class="abstract">
+        <summary>
+          <span class="pub_head"><span class="pub_type julia">Julia</span><span class="pub_type algebra">Comp. algebra</span> <strong>OSCAR</strong> <span class="pub_links"><a href="https://github.com/oscar-system/Oscar.jl" target="_blank">Code</a></span></span>
+          <span class="pub_meta">Developer of non-commutative algebra in the OSCAR computer algebra system.</span>
+        </summary>
+        <p>
+        <a href="https://www.oscar-system.org" target="_blank">OSCAR</a> is an open source computer algebra system for computations in algebra, geometry, and number theory, written in Julia.
+        I develop its functionality for non-commutative algebra.
+        </p>
+      </details>
+    </li>
+    <li class="publication_item">
+      <details class="abstract">
+        <summary>
+          <span class="pub_head"><span class="pub_type cpp">C++</span><span class="pub_type gui">GUI</span> <strong>Patchworking-GUI</strong> <span class="pub_links"><a href="https://page.math.tu-berlin.de/~wack/patchworking/patchworking.html" target="_blank">Web</a></span></span>
+          <span class="pub_meta">A graphical user interface for the construction of combinatorial patchworks.</span>
         </summary>
         <p>
         A feature rich graphical user interface for the construction of combinatorial patchworks.
@@ -198,12 +263,45 @@ of all 121 real schemes of degree seven by T-curves.
     <li class="publication_item">
       <details class="abstract">
         <summary>
-          <a href="https://github.com/Sequenzer/Orcus.jl" target="_blank" data-lang="Julia">Orcus.jl</a>
-          <strong>Description:</strong>
-          <span>A quantitative backtesting engine for trading strategies in Julia.
-          </span>
-          <strong>Language:</strong>
-          <em>Julia</em>
+          <span class="pub_head"><span class="pub_type julia">Julia</span><span class="pub_type algebra">Comp. algebra</span> <strong>QuantumAutomorphismGroups.jl</strong> <span class="pub_links"><a href="https://github.com/dmg-lab/QuantumAutomorphismGroups.jl" target="_blank">Code</a><a href="https://doi.org/10.1016/j.jalgebra.2024.11.036" target="_blank">Paper</a></span></span>
+          <span class="pub_meta">A database of quantum automorphism groups.</span>
+        </summary>
+        <p>
+        This package provides a database of quantum automorphism groups of all matroids on at most 6 elements with some matroids on 7 elements.
+        The database is generated using the <a href="https://github.com/oscar-system/Oscar.jl">OSCAR</a> computer algebra system and can be queried using the Julia programming language.
+        It is the companion package to the publication <a href="https://doi.org/10.1016/j.jalgebra.2024.11.036" target="_blank">Quantum automorphisms of matroids</a>.
+        </p>
+      </details>
+    </li>
+    <li class="publication_item">
+      <details class="abstract">
+        <summary>
+          <span class="pub_head"><span class="pub_type julia">Julia</span><span class="pub_type algebra">Comp. algebra</span> <strong>GroebnerQuantumSym.jl</strong> <span class="pub_links"><a href="https://github.com/dmg-lab/GroebnerQuantumSym.jl" target="_blank">Code</a><a href="https://doi.org/10.1016/j.jsc.2026.102565" target="_blank">Paper</a></span></span>
+          <span class="pub_meta">Tools for the computation of Gröbner bases for quantum symmetric groups.</span>
+        </summary>
+        <p>
+        This package provides tools for the computation of Gröbner bases for the two-sided ideal used in the construction of Wangs quantum symmetric group.
+        It is paired with the publication <a href="https://doi.org/10.1016/j.jsc.2026.102565" target="_blank">Finite Gröbner bases for quantum symmetric groups</a>.
+        </p>
+      </details>
+    </li>
+    <li class="publication_item">
+      <details class="abstract">
+        <summary>
+          <span class="pub_head"><span class="pub_type algebra">Comp. algebra</span> <strong>CombinatorialPatchworking</strong> <span class="pub_links"><a href="https://github.com/dmg-lab/CombinatorialPatchworking" target="_blank">Code</a><a href="https://arxiv.org/abs/2602.06888" target="_blank">Paper</a></span></span>
+          <span class="pub_meta">Explicit patchworks realizing all 121 real schemes of degree seven.</span>
+        </summary>
+        <p>
+        One combinatorial patchwork of the dilated triangle for each of the 121 real schemes of smooth real plane curves of degree seven, stored as .pcom files that load directly into <a href="https://polymake.org">polymake</a> and <a href="https://www.oscar-system.org">OSCAR</a>.
+        It is the data companion to <a href="https://arxiv.org/abs/2602.06888" target="_blank">121 Patchworked Curves of Degree Seven</a>.
+        </p>
+      </details>
+    </li>
+    <li class="publication_item">
+      <details class="abstract">
+        <summary>
+          <span class="pub_head"><span class="pub_type julia">Julia</span> <strong>Orcus.jl</strong> <span class="pub_links"><a href="https://github.com/Sequenzer/Orcus.jl" target="_blank">Code</a></span></span>
+          <span class="pub_meta">A quantitative backtesting engine for trading strategies in Julia.</span>
         </summary>
         <p>
         A backtesting engine for quantitative finance, written in Julia and focused on research and signal authoring.
@@ -212,77 +310,68 @@ of all 121 real schemes of degree seven by T-curves.
         </p>
       </details>
     </li>
-
-
-    <li class="publication_item">
-      <details class="abstract">
-        <summary>
-          <a href="https://github.com/dmg-lab/QuantumAutomorphismGroups.jl" target="_blank" data-lang="Julia">QuantumAutomorphismGroups.jl</a>
-          <strong>Description:</strong>
-          <span>A database of quantum automorphism groups.</span>
-          <strong>Language:</strong>
-          <em>Julia</em>
-        </summary>
-        <p>
-        This package provides a database of quantum automorphism groups of all matroids on at most 6 elements with some matroids on 7 elements.
-        The database is generated using the <a href="https://github.com/oscar-system/Oscar.jl">OSCAR</a> computer algebra system and can be queried using the Julia programming language.
-        It is the companion package to the publication <a href="https://doi.org/10.1016/j.jalgebra.2024.11.036" target="_blank">Quantum automorphisms of matroids</a>.
-
-        </p>
-      </details>
-    </li>
-    <li class="publication_item">
-      <details class="abstract">
-        <summary>
-          <a href="https://github.com/dmg-lab/GroebnerQuantumSym.jl" target="_blank" data-lang="Julia">GroebnerQuantumSym.jl</a>
-          <strong>Description:</strong>
-          <span>Tools for the computation of Gröbner bases for quantum symmetric groups.</span>
-          <strong>Language:</strong>
-          <em>Julia</em>
-        </summary>
-        <p>
-        This package provides tools for the computation of Gröbner bases for the two-sided ideal used in the construction of Wangs quantum symmetric group.
-        It is paired with the publication <a href="https://doi.org/10.1016/j.jsc.2026.102565" target="_blank">Finite Gröbner bases for quantum symmetric groups</a>.
-        </p>
-      </details>
-    </li>
-
   </ul>
-
 </section>
 
 <section id="teaching">
   <h1>Teaching</h1>
   <p>
-  I have taught the following courses, as teaching assistant at TU Berlin and before that as student assistant at Goethe University Frankfurt:
+  I have 9 years of experience teaching university courses in mathematics at Technical University Berlin and Goethe University Frankfurt.
   </p>
-  <table class="teaching_table">
-    <thead>
-      <tr><th>Semester</th><th>Course</th><th>Keywords</th></tr>
-    </thead>
-    <tbody>
-      <tr class="teaching_group"><th colspan="3">Technische Universität Berlin <em>Teaching Assistant</em></th></tr>
-      <tr><td>SS 2026</td><td>Computational Mathematics II</td><td>data structures, algorithms, Julia</td></tr>
-      <tr><td>WS 2025/26</td><td>Discrete Mathematics II</td><td>algebraic curves, tropical geometry</td></tr>
-      <tr><td>SS 2025</td><td>Computational Mathematics II</td><td>data structures, algorithms, Julia</td></tr>
-      <tr><td>WS 2024/25</td><td>Computational Mathematics I</td><td>data structures, algorithms, Python</td></tr>
-      <tr><td>SS 2024</td><td>Computational Mathematics II</td><td>data structures, algorithms, Julia</td></tr>
-      <tr><td>WS 2023/24</td><td>Mathematical Physics I</td><td>dynamical systems, differential equations</td></tr>
-      <tr><td>SS 2023</td><td>Computational Mathematics II</td><td>data structures, algorithms, Julia</td></tr>
-      <tr><td>WS 2022/23</td><td>Computational Mathematics I</td><td>data structures, algorithms, Python</td></tr>
-    </tbody>
-    <tbody>
-      <tr class="teaching_group"><th colspan="3">Goethe University Frankfurt <em>Student Assistant</em></th></tr>
-      <tr><td>SS 2022</td><td>Discrete Mathematics</td><td>optimization, matroid theory</td></tr>
-      <tr><td>SS 2022</td><td>Elementary Mathematics II</td><td>elementary geometry, constructions</td></tr>
-      <tr><td>WS 2021/22</td><td>Introduction to Computer-Oriented Mathematics</td><td>numerics, algorithms, programming</td></tr>
-      <tr><td>WS 2021/22</td><td>Elementary Mathematics I</td><td>linear algebra, divisibility, proofs</td></tr>
-      <tr><td>SS 2019</td><td>Discrete Mathematics</td><td>optimization, matroid theory</td></tr>
-      <tr><td>SS 2019</td><td>Elementary Mathematics II</td><td>elementary geometry, constructions</td></tr>
-      <tr><td>WS 2018/19</td><td>Elementary Mathematics I</td><td>linear algebra, divisibility, proofs</td></tr>
-      <tr><td>WS 2017/18</td><td>Elementary Mathematics I</td><td>linear algebra, divisibility, proofs</td></tr>
-    </tbody>
-  </table>
+  <h2>Courses</h2>
+  <div class="tag_filter" data-items="#teaching .publication_item"></div>
+  <div class="teach_group pub_panel">
+    <div class="teach_head">
+      <h3>Teaching assistant</h3>
+      <span class="teach_place">Technical University Berlin</span>
+      <span class="teach_span">2022–2026</span>
+    </div>
+    <ul class="publication_list">
+      <li class="publication_item"><strong>Analysis I and Linear Algebra for Engineers</strong><span class="teach_tags"><span class="pub_type service">Service course</span></span><span class="teach_terms"><span>WS 2026/27</span></span></li>
+      <li class="publication_item"><strong>Computational Mathematics II</strong><span class="teach_tags"><span class="pub_type programming">Programming</span></span><span class="teach_terms"><span>SS 2026</span><span>SS 2025</span><span>SS 2024</span><span>SS 2023</span></span></li>
+      <li class="publication_item"><strong>Discrete Mathematics II</strong><span class="teach_tags"><span class="pub_type discrete">Disc. math</span></span><span class="teach_terms"><span>WS 2025/26</span></span></li>
+      <li class="publication_item"><strong>Computational Mathematics I</strong><span class="teach_tags"><span class="pub_type programming">Programming</span></span><span class="teach_terms"><span>WS 2024/25</span><span>WS 2022/23</span></span></li>
+      <li class="publication_item"><strong>Mathematical Physics I</strong><span class="teach_tags"><span class="pub_type dynamics">Dynamical systems</span></span><span class="teach_terms"><span>WS 2023/24</span></span></li>
+    </ul>
+  </div>
+  <div class="teach_group pub_panel">
+    <div class="teach_head">
+      <h3>Student assistant</h3>
+      <span class="teach_place">Goethe University Frankfurt</span>
+      <span class="teach_span">2017–2022</span>
+    </div>
+    <ul class="publication_list">
+      <li class="publication_item"><strong>Discrete Mathematics</strong><span class="teach_tags"><span class="pub_type discrete">Disc. math</span></span><span class="teach_terms"><span>SS 2022</span><span>SS 2019</span></span></li>
+      <li class="publication_item"><strong>Elementary Mathematics II</strong><span class="teach_tags"><span class="pub_type service">Service course</span></span><span class="teach_terms"><span>SS 2022</span><span>SS 2019</span></span></li>
+      <li class="publication_item"><strong>Introduction to Computer-Oriented Mathematics</strong><span class="teach_tags"><span class="pub_type programming">Programming</span></span><span class="teach_terms"><span>WS 2021/22</span></span></li>
+      <li class="publication_item"><strong>Elementary Mathematics I</strong><span class="teach_tags"><span class="pub_type service">Service course</span></span><span class="teach_terms"><span>WS 2021/22</span><span>WS 2018/19</span><span>WS 2017/18</span></span></li>
+    </ul>
+  </div>
 </section>
+<script>
+  for (const bar of document.querySelectorAll(".tag_filter")) {
+    const items = [...document.querySelectorAll(bar.dataset.items)].map(li => ({ li,
+      badges: [...li.querySelectorAll(".pub_type")].map(t => t.textContent),
+      hidden: li.dataset.tags ? li.dataset.tags.split(",") : [] }));
+    items.forEach(i => i.tags = [...i.badges, ...i.hidden]);
+    const panels = [...new Set(items.map(i => i.li.closest(".pub_panel")).filter(Boolean))];
+    const chips = [null, ...new Set([...items.flatMap(i => i.badges), ...items.flatMap(i => i.hidden)])].map(tag => {
+      const chip = document.createElement("button");
+      const count = document.createElement("span");
+      chip.type = "button";
+      chip.className = "filter_chip";
+      count.textContent = items.filter(i => tag === null || i.tags.includes(tag)).length;
+      chip.append(tag ?? "All", " ", count);
+      chip.setAttribute("aria-pressed", tag === null);
+      chip.addEventListener("click", () => {
+        chips.forEach(c => c.setAttribute("aria-pressed", c === chip));
+        items.forEach(i => i.li.hidden = tag !== null && !i.tags.includes(tag));
+        panels.forEach(p => p.hidden = !p.querySelector(".publication_item:not([hidden])"));
+      });
+      return chip;
+    });
+    bar.append(...chips);
+  }
+</script>
 </body>
 </html>
